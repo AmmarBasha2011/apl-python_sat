@@ -1,20 +1,20 @@
 {
-  "name": "python_sat",
-  "package": "python-sat",
-  "version": "1.0.0",
-  "title": "مكتبة python_sat — مكتبة pycard للغة APL للغة APL",
-  "description": "مكتبة pycard للغة APL. كلمات عربية للغة APL تلف حزمة pycard.",
-  "entry": "python_sat_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-sat"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_sat"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_sat"
+ "name": "python_sat",
+ "package": "python-sat",
+ "version": "1.0.0",
+ "title": "مكتبة python_sat للغة APL",
+ "description": "مكتبة pycard للغة APL. كلمات عربية للغة APL تلف حزمة pycard.",
+ "entry": "python_sat_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-sat"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_sat"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_sat"
 }
